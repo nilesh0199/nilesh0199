@@ -322,11 +322,19 @@
 <div align="center">
   <br/>
   <a href="https://github.com/nilesh0199?tab=achievements">
-    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" alt="YOLO" title="YOLO - Merged PR without review" />
+    <img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="65" alt="Pull Shark (Bronze x2)" title="Pull Shark (Bronze x2) - Merged 16+ Pull Requests" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/nilesh0199?tab=achievements">
-    <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="60" alt="Quickdraw" title="Quickdraw - Closed issue/PR within 5 minutes" />
+    <img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="65" alt="Pair Extraordinaire" title="Pair Extraordinaire - Co-authored commits on merged PR" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/nilesh0199?tab=achievements">
+    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="65" alt="YOLO" title="YOLO - Merged PR without review" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/nilesh0199?tab=achievements">
+    <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="65" alt="Quickdraw" title="Quickdraw - Closed issue/PR within 5 minutes" />
   </a>
 </div>
 
