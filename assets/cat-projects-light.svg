@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="72" viewBox="0 0 880 72" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace; }
+      @keyframes breathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.04); } }
+      @keyframes sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(8deg); } }
+      @keyframes blink { 0%, 91%, 100% { transform: scaleY(1); } 94%, 97% { transform: scaleY(0.1); } }
+      .cat-body { transform-box: fill-box; transform-origin: bottom center; animation: breathe 3.6s ease-in-out infinite; }
+      .cat-tail { transform-box: fill-box; transform-origin: bottom left; animation: sway 3.2s ease-in-out infinite; }
+      .eyes { transform-box: fill-box; transform-origin: center; animation: blink 4.4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <line x1="0" y1="62" x2="880" y2="62" stroke="#d8d4ca" stroke-width="1" />
+  <text x="2" y="50" class="mono" font-size="11" fill="#71717a">projects &amp; builds</text>
+  <g transform="translate(772, 2)">
+    <path d="M46 56 C61 56, 67 42, 60 32 C56 26, 61 21, 65 24" stroke="#18181b" stroke-width="5.2" stroke-linecap="round" class="cat-tail" />
+    <g class="cat-body">
+      <path d="M20 60 C15 49, 17 34, 28 29 C39 24, 52 31, 52 47 C52 55, 47 60, 40 60 Z" fill="#18181b" />
+      <path d="M43 34 C45 36.5, 45.5 39, 44.5 40.5 M47 41 C49 43, 49.5 45.5, 48.5 47" stroke="#fafafa" stroke-width="1.6" stroke-linecap="round" opacity="0.16" />
+      <path d="M20 31.5 Q30 34.5 39 30.5" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" />
+      <circle cx="28" cy="34.2" r="2" fill="#fbbf24" />
+      <path d="M20 21 L17 7 L29 14 Z" fill="#18181b" />
+      <path d="M32 14 L42 6 L42 21 Z" fill="#18181b" />
+      <path d="M21.4 18.8 L19.6 11.2 L26.5 15.2 Z" fill="#f4a8b8" opacity="0.7" />
+      <path d="M33.8 15.2 L40 10.6 L39.8 18.6 Z" fill="#f4a8b8" opacity="0.7" />
+      <ellipse cx="30" cy="22.5" rx="12.5" ry="10.2" fill="#18181b" />
+      <ellipse cx="22" cy="24.8" rx="2.3" ry="1.3" fill="#f472b6" opacity="0.38" />
+      <ellipse cx="37.8" cy="24.8" rx="2.3" ry="1.3" fill="#f472b6" opacity="0.38" />
+      <g class="eyes">
+        <circle cx="24.8" cy="22" r="2" fill="#fafafa" />
+        <circle cx="34.6" cy="22" r="2" fill="#fafafa" />
+        <circle cx="25.4" cy="21.2" r="0.65" fill="#10b981" />
+        <circle cx="35.2" cy="21.2" r="0.65" fill="#10b981" />
+      </g>
+      <ellipse cx="29.7" cy="24.1" rx="1.3" ry="0.95" fill="#f4a8b8" />
+      <path d="M27.4 26 Q28.6 27.3 29.7 25.9 Q30.8 27.3 32 26" stroke="#fafafa" stroke-width="1.2" stroke-linecap="round" opacity="0.82" />
+      <path d="M19 23.6 L11.5 22.8 M19 26 L12 27 M41 23.6 L48 22.8 M41 26 L47.5 27" stroke="#18181b" stroke-width="1.2" stroke-linecap="round" opacity="0.55" />
+      <ellipse cx="24.5" cy="59.4" rx="4.6" ry="2.5" fill="#18181b" />
+      <ellipse cx="33.5" cy="59.4" rx="4.6" ry="2.5" fill="#18181b" />
+    </g>
+  </g>
+</svg>
