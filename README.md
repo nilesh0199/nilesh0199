@@ -23,10 +23,6 @@
   <img src="https://komarev.com/ghpvc/?username=nilesh0199&style=flat-square&color=27272a&label=views" alt="Profile views" />
 </p>
 
-<p align="center">
-  Explore my interactive portfolio, terminal, resume, and live project demos at <a href="https://nileshterminal.dev"><b>nileshterminal.dev ↗</b></a>
-</p>
-
 | | |
 | :--- | :--- |
 | **`Now`** | NVIDIA 6G Dev Program · Google Cloud Arcade: Legend Tier (`121` pts) |
@@ -38,7 +34,7 @@
 
 ### Selected Work
 
-Six latest hackathon builds — view interactive previews, project breakdowns, and live demos on **[nileshterminal.dev ↗](https://nileshterminal.dev/#projects)**, or browse the full notes in [PROJECTS.md](./PROJECTS.md).
+Six latest hackathon builds — detailed notes in [PROJECTS.md](./PROJECTS.md).
 
 | Project | Summary | Stack | Recognition | Links |
 | :--- | :--- | :--- | :--- | :--- |
