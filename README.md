@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://nileshterminal.dev">
-    <img src="https://img.shields.io/badge/nileshterminal.dev-047857?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-nileshterminal.dev-047857?style=flat-square&logo=googlechrome&logoColor=white&labelColor=18181b" alt="Portfolio — nileshterminal.dev" />
   </a>
   <a href="https://www.linkedin.com/in/nilesh-h-thipe-372291253/">
     <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -21,6 +21,10 @@
     <img src="https://img.shields.io/badge/Email-nileshthipe123%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=nilesh0199&style=flat-square&color=27272a&label=views" alt="Profile views" />
+</p>
+
+<p align="center">
+  Explore my interactive portfolio, terminal, resume, and live project demos at <a href="https://nileshterminal.dev"><b>nileshterminal.dev ↗</b></a>
 </p>
 
 | | |
@@ -38,7 +42,7 @@
 
 ### Selected Work
 
-Six latest hackathon builds — deeper write-ups are in [PROJECTS.md](./PROJECTS.md) and on [nileshterminal.dev](https://nileshterminal.dev/#projects).
+Six latest hackathon builds — view interactive previews, project breakdowns, and live demos on **[nileshterminal.dev ↗](https://nileshterminal.dev/#projects)**, or browse the full notes in [PROJECTS.md](./PROJECTS.md).
 
 | Project | Summary | Stack | Recognition | Links |
 | :--- | :--- | :--- | :--- | :--- |
