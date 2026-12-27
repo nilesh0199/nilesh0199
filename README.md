@@ -34,11 +34,7 @@
 | **`Focus`** | Backend engineering, agentic AI, cloud infrastructure & web security |
 | **`Education`** | B.C.A. (Jul 2025 – May 2028) · GH Raisoni University, Nagpur |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cat-projects-light.svg" />
-  <img src="./assets/cat-projects-light.svg" width="100%" alt="Selected projects divider with sitting cat" />
-</picture>
+---
 
 ### Selected Work
 
@@ -145,8 +141,6 @@ Full timeline, 6 certifications, 4 workshops, and community visits are in [ACHIE
   </a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img src="./assets/footer-light.svg" width="100%" alt="nileshterminal.dev footer with stretching cat" />
-</picture>
+---
+
+<sub><strong>nileshterminal.dev · © 2026</strong> — DSA in Python · SQL &amp; Supabase · Linux &amp; web security · Agentic AI</sub>
