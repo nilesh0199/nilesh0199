@@ -5,45 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://nileshterminal.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" />
-      <img src="./assets/btn-portfolio-light.svg" height="36" alt="Portfolio — nileshterminal.dev" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/nilesh-h-thipe-372291253/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
-      <img src="./assets/btn-linkedin-light.svg" height="36" alt="LinkedIn" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://x.com/Nileshthipe19">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg" />
-      <img src="./assets/btn-x-light.svg" height="36" alt="Twitter / X — @Nileshthipe19" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://dev.to/nileshthipe">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-dev-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-dev-light.svg" />
-      <img src="./assets/btn-dev-light.svg" height="36" alt="DEV — @nileshthipe" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="mailto:nileshthipe123@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
-      <img src="./assets/btn-email-light.svg" height="36" alt="Email — nileshthipe123@gmail.com" />
-    </picture>
-  </a>
+  <a href="https://nileshterminal.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio-light.svg" height="36" alt="Portfolio — nileshterminal.dev" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nilesh-h-thipe-372291253/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin-light.svg" height="36" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;<a href="https://x.com/Nileshthipe19"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg" /><img src="./assets/btn-x-light.svg" height="36" alt="Twitter / X — @Nileshthipe19" /></picture></a>&nbsp;&nbsp;<a href="https://dev.to/nileshthipe"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-dev-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-dev-light.svg" /><img src="./assets/btn-dev-light.svg" height="36" alt="DEV — @nileshthipe" /></picture></a>&nbsp;&nbsp;<a href="mailto:nileshthipe123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email-light.svg" height="36" alt="Email — nileshthipe123@gmail.com" /></picture></a>
 </p>
 
 | | |
