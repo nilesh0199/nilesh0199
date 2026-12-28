@@ -6,21 +6,44 @@
 
 <p align="center">
   <a href="https://nileshterminal.dev">
-    <img src="https://img.shields.io/badge/Portfolio-nileshterminal.dev-047857?style=flat-square&logo=googlechrome&logoColor=white&labelColor=18181b" alt="Portfolio — nileshterminal.dev" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" />
+      <img src="./assets/btn-portfolio-light.svg" height="36" alt="Portfolio — nileshterminal.dev" />
+    </picture>
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/nilesh-h-thipe-372291253/">
-    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+      <img src="./assets/btn-linkedin-light.svg" height="36" alt="LinkedIn" />
+    </picture>
   </a>
+  &nbsp;
   <a href="https://x.com/Nileshthipe19">
-    <img src="https://img.shields.io/badge/X-@Nileshthipe19-18181b?style=flat-square&logo=x&logoColor=white" alt="X" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg" />
+      <img src="./assets/btn-x-light.svg" height="36" alt="Twitter / X — @Nileshthipe19" />
+    </picture>
   </a>
+  &nbsp;
   <a href="https://dev.to/nileshthipe">
-    <img src="https://img.shields.io/badge/DEV-@nileshthipe-18181b?style=flat-square&logo=devdotto&logoColor=white" alt="DEV" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-dev-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-dev-light.svg" />
+      <img src="./assets/btn-dev-light.svg" height="36" alt="DEV — @nileshthipe" />
+    </picture>
   </a>
+  &nbsp;
   <a href="mailto:nileshthipe123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nileshthipe123%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
+      <img src="./assets/btn-email-light.svg" height="36" alt="Email — nileshthipe123@gmail.com" />
+    </picture>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=nilesh0199&style=flat-square&color=27272a&label=views" alt="Profile views" />
 </p>
 
 | | |
@@ -103,6 +126,7 @@ Full timeline, 6 certifications, 4 workshops, and community visits are in [ACHIE
     <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Anilesh0199%2Btype%3Aissue&query=%24.total_count&label=Issues%20Opened&style=flat-square&color=047857&labelColor=18181b" alt="Issues Opened" />
   </a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fnilesh0199%3Fy%3Dlast&query=%24.total.lastYear&label=Last%20year&style=flat-square&color=047857&labelColor=18181b" alt="Contributions in the last year" />
+  <img src="https://komarev.com/ghpvc/?username=nilesh0199&style=flat-square&color=27272a&labelColor=18181b&label=Views" alt="Profile views" />
 </p>
 
 <p align="center">
