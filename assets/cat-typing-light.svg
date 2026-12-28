@@ -16,7 +16,7 @@
     </style>
   </defs>
   <line x1="0" y1="59" x2="880" y2="59" stroke="#d8d4ca" stroke-width="1" />
-  <text x="2" y="47" class="mono" font-size="11" fill="#71717a">github activity &amp; stats</text>
+  <text x="2" y="48" class="mono" font-size="13" font-weight="500" fill="#52525b">github activity &amp; stats</text>
   <g transform="translate(744, 4)">
     <path d="M19 49 C8 48, 5 34, 14 27 C17 24.5, 19 21, 16 18" stroke="#18181b" stroke-width="5.2" stroke-linecap="round" class="cat-tail" />
     <g class="cat-body">
