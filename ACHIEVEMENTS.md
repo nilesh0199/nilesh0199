@@ -19,6 +19,7 @@ Verified timeline of hackathons, programs, certifications, workshops, and GitHub
 
 | Date | Title | Outcome / Role |
 | :--- | :--- | :--- |
+| `2026` | **[Open-Source Contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Anilesh0199+-user%3Anilesh0199)** | 48 merged external PRs (JWT/Redis blacklisting, etcd hot-reload, DevTrack) |
 | `Dec 2026` | **NVIDIA 6G Developer Program** | Program Member · AI & Wireless Networks |
 | `Dec 2026` | **PromptWars Challenge 6** | `97.19/100` · ClearHale |
 | `Dec 2026` | **WeMakeDevs × AWS Winter Hacks** | Team Bugging Bad · Secret Santa, Sorted |
@@ -45,12 +46,11 @@ Verified timeline of hackathons, programs, certifications, workshops, and GitHub
 
 ---
 
-## Workshops & Participation (4)
+## Workshops & Participation (3)
 
 - **Local Code to Live URL — AWS Workshop** · GFG KDKCE × AWS UG Nagpur (`Mar 2026`)
 - **[AI Tools Workshop](https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd09971024855)** · Be10x (`Feb 2026`)
 - **Google DevFest Nagpur 2025 — Attendee** · GDG Nagpur (`Dec 2025`)
-- **Google DevFest 2025 — Attendee** · Google Developers Group (`Dec 2025`)
 
 ---
 
@@ -58,7 +58,7 @@ Verified timeline of hackathons, programs, certifications, workshops, and GitHub
 
 - **AWS Community Day Nagpur 2026** — Persistent Systems · AWS User Group Nagpur (`Sep 2026`)
 - **Industrial Visit — BISAG-N, Gandhinagar** — Space applications, AI & geo-informatics (`Sep 2026`)
-- **Industrial Visit — eInfochips, Ahmedabad** — DevOps & end-to-end engineering (`2026`)
+- **Industrial Visit — eInfochips, Ahmedabad** — DevOps & end-to-end engineering (`Sep 2026`)
 - **Serverless Applications with AWS Lambda** — AWS Student Builder Group IGDTUW (`2026`)
 - **Google DevFest Nagpur 2025** — Think Track · GenAI, AI agents & on-device inference (`Dec 2025`)
 

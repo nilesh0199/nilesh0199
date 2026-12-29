@@ -46,16 +46,17 @@ Six latest hackathon builds — detailed notes in [PROJECTS.md](./PROJECTS.md).
 | :--- | :--- |
 | **languages** | `TypeScript` `JavaScript` `Python` `C` `C++` `SQL` |
 | **web** | `React` `Next.js` `Node.js` `Express` `Vite` `Tailwind` |
-| **ai / agents** | `Gemini` `Google ADK` `Groq` `FalkorDB` `Prompt Eng` |
+| **ai / agents** | `Gemini` `Google ADK` `Groq` `FalkorDB` `Cloud Vision` |
 | **cloud / db** | `Google Cloud` `AWS` `Supabase` `Firebase` `MongoDB` |
-| **tools** | `Git` `GitHub` `Linux` `Vercel` `Render` |
+| **tools** | `Git` `GitHub` `Docker` `Linux` `Vercel` `Render` |
 
 ---
 
 ### Highlights & Certifications
 
-Full timeline, 6 certifications, 4 workshops, and community visits are in [ACHIEVEMENTS.md](./ACHIEVEMENTS.md).
+Full timeline, 6 certifications, 3 participation/workshop entries, and community visits are in [ACHIEVEMENTS.md](./ACHIEVEMENTS.md).
 
+- **`2026`** — **Open-Source Contributions** · [48 merged external PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Anilesh0199+-user%3Anilesh0199) (JWT/Redis blacklisting, etcd hot-reload, DevTrack)
 - **`Dec 2026`** — **NVIDIA 6G Developer Program** · Program Member (AI & Wireless Networks)
 - **`Dec 2026`** — **PromptWars Challenge 6** · `97.19/100` (ClearHale)
 - **`Oct 2026`** — **No Hands: The Wispr Challenge** · **\$100 Prize Winner** (OfferClara)
